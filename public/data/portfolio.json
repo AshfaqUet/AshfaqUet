@@ -1,0 +1,400 @@
+{
+  "site": {
+    "title": "Muhammad Ashfaq | Senior AI/LLM Engineer",
+    "description": "Muhammad Ashfaq is a Senior AI/LLM Engineer and Python backend engineer focused on agentic AI, RAG systems, cloud automation, and scalable backend platforms.",
+    "footerText": "Built by Muhammad Ashfaq with a focus on AI systems, backend engineering, and production-ready delivery."
+  },
+  "person": {
+    "name": "Muhammad Ashfaq",
+    "role": "Senior AI/LLM Engineer",
+    "tagline": "I build agentic AI workflows, RAG systems, and scalable Python backends that turn complex operations into dependable products.",
+    "location": "Islamabad, Pakistan",
+    "availability": "",
+    "email": "mashfaquet@gmail.com",
+    "resumeUrl": "resumes/muhammad-ashfaq-genai-resume.pdf",
+    "profileImage": "profile.jpg",
+    "stats": [
+      {
+        "value": "5+",
+        "label": "Years building production systems"
+      },
+      {
+        "value": "3",
+        "label": "Agentic AI prototypes delivered"
+      },
+      {
+        "value": "4",
+        "label": "Cloud platforms worked across"
+      }
+    ]
+  },
+  "socialLinks": [
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/muhammad-ashfaq-a601341b6"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:mashfaquet@gmail.com"
+    }
+  ],
+  "services": [
+    {
+      "number": "01",
+      "title": "Agentic AI & RAG Systems",
+      "description": "Design grounded AI assistants and multi-step agent workflows that connect documents, tools, and business context into useful operational products.",
+      "tags": ["RAG", "LangGraph", "Tool Calling", "OpenAI API"],
+      "engagement": "Prototypes & production builds"
+    },
+    {
+      "number": "02",
+      "title": "Python Backend Architecture",
+      "description": "Build maintainable backend services, APIs, async workers, integrations, and automation pipelines that scale with the product.",
+      "tags": ["Python", "FastAPI", "gRPC", "Celery"],
+      "engagement": "Product engineering"
+    },
+    {
+      "number": "03",
+      "title": "Cloud Automation & Platforms",
+      "description": "Develop multi-cloud workflows for discovery, operations, disaster recovery, and deployment with clear ownership and reliability in mind.",
+      "tags": ["AWS", "Azure", "GCP", "Docker"],
+      "engagement": "Cloud & platform work"
+    }
+  ],
+  "about": {
+    "heading": "Engineering AI systems that are practical, reliable, and ready for production",
+    "intro": "I am a Python backend engineer with nearly six years of experience across cloud automation, backend architecture, data workflows, and applied GenAI systems.",
+    "details": [
+      "My recent work blends classic backend engineering with LLM application design, including retrieval-augmented generation, LangGraph-based agents, tool-calling workflows, and document-aware automation.",
+      "Across Tkxel and Wanclouds, I have built microservices, DRaaS capabilities, onboarding and payment flows, asynchronous job systems, and multi-cloud discovery platforms with a strong emphasis on clean architecture and maintainability.",
+      "I enjoy building systems that are useful in real operational environments, from AI assistants over internal policy documents to cloud recovery platforms and automated business workflows."
+    ]
+  },
+  "skills": [
+    {
+      "category": "LLM and Agentic AI",
+      "items": ["RAG", "LangChain", "LangGraph", "LangSmith", "Tool Calling", "Prompt Engineering", "Document QA", "Workflow Orchestration"]
+    },
+    {
+      "category": "Models and Retrieval",
+      "items": ["OpenAI API", "Ollama", "Gemini", "Embeddings", "FAISS", "Chroma", "Vector Search", "Retrieval Pipelines"]
+    },
+    {
+      "category": "Backend Engineering",
+      "items": ["Python", "FastAPI", "Flask", "REST APIs", "gRPC", "Celery", "Authentication", "Webhooks"]
+    },
+    {
+      "category": "Backend Engineering",
+      "items": ["Python", "FastAPI", "Flask", "REST APIs", "gRPC", "Celery", "Authentication", "Webhooks"]
+    },
+    {
+      "category": "Cloud, Data, and Delivery",
+      "items": ["AWS", "Azure", "GCP", "IBM Cloud", "Docker", "Kubernetes", "PostgreSQL", "MySQL", "GitHub Actions", "CI/CD"]
+    }
+  ],
+  "experience": [
+    {
+      "company": "Tkxel",
+      "role": "Senior Software Engineer",
+      "period": "May 2025 - Present",
+      "location": "Lahore, Pakistan",
+      "techStack": ["Python", "FastAPI", "LangGraph", "RAG", "Automation"],
+      "summary": "Leading backend and applied AI work across client products, automation pipelines, and internal GenAI prototypes.",
+      "highlights": [
+        "Built the backend architecture for Vybee, covering onboarding, booking, scheduling, Discord orchestration, payments, and notifications.",
+        "Designed Accurate Samples+, an automated medical sample management platform with delivery allocation, demand detection, dispensation tracking, and inventory alerts.",
+        "Converted a complex Alteryx workflow into a Python automation pipeline with data cleaning, transformation, validation, logging, and improved reliability.",
+        "Built GenAI prototypes including a company policy RAG assistant, a customer sentiment analysis agent, and LangGraph-based hiring workflows with tool integrations."
+      ]
+    },
+    {
+      "company": "Wanclouds",
+      "role": "Software Engineer",
+      "period": "February 2021 - May 2025",
+      "location": "Islamabad, Pakistan",
+      "techStack": ["Python", "gRPC", "Celery", "Docker", "AWS", "Kubernetes"],
+      "summary": "Built cloud automation and disaster recovery systems for multi-cloud environments with a focus on scalable backend services.",
+      "highlights": [
+        "Developed Python microservices for cloud resource discovery, resource mapping, and backend automation workflows.",
+        "Implemented gRPC-based inter-service communication to improve reliability across distributed services.",
+        "Enhanced DRaaS capabilities for VPCs, Kubernetes/EKS, and COS buckets using multiprocessing and multithreading.",
+        "Improved scalability with Celery background processing and supported Dockerized deployments, CI/CD workflows, code reviews, and team mentorship."
+      ]
+    },
+    {
+      "company": "Wanclouds",
+      "role": "Software Engineering Intern",
+      "period": "October 2020 - January 2021",
+      "location": "Islamabad, Pakistan",
+      "techStack": ["FastAPI", "Flask", "REST APIs", "Python"],
+      "summary": "Started in backend web development and API integration work with Python frameworks.",
+      "highlights": [
+        "Built and maintained FastAPI and Flask applications with REST APIs and schema validations.",
+        "Debugged and optimized existing codebases to improve performance and maintainability.",
+        "Worked with cross-functional teammates to deliver backend integrations and more reliable application behavior."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Company Policy RAG Assistant",
+      "year": "2026",
+      "summary": "An internal GenAI assistant for policy search and document Q&A built on retrieval, embeddings, and grounded answer generation.",
+      "techStack": ["OpenAI API", "Ollama", "RAG", "FAISS", "Chroma", "Python"],
+      "image": "",
+      "liveUrl": "",
+      "repoUrl": "",
+      "highlights": [
+        "Built document chunking, vector search, and retrieval flows to answer questions against internal policy content.",
+        "Explored multiple retrieval approaches to improve answer relevance and reduce manual policy lookup effort."
+      ]
+    },
+    {
+      "title": "Customer Sentiment Analysis Agent",
+      "year": "2026",
+      "summary": "An agentic AI prototype that analyzes customer conversations, classifies sentiment, and surfaces recurring issues with business context.",
+      "techStack": ["Agentic AI", "LLM Workflows", "Slack", "Jira", "Bitbucket", "Email Integrations"],
+      "image": "",
+      "liveUrl": "",
+      "repoUrl": "",
+      "highlights": [
+        "Built an LLM-powered workflow to classify sentiment, summarize concerns, and support issue prioritization.",
+        "Connected external tools so the system could retrieve business and engineering context before generating follow-up insights."
+      ]
+    },
+    {
+      "title": "Hiring Agent",
+      "year": "2026",
+      "summary": "A LangGraph-based hiring workflow prototype built around graph state, routing, and tool usage for structured recruiting assistance.",
+      "techStack": ["LangGraph", "LangChain", "Tool Calling", "Chatbot Workflows", "Python"],
+      "image": "",
+      "liveUrl": "",
+      "repoUrl": "",
+      "highlights": [
+        "Modeled multi-step hiring flows with conditional routing, graph nodes, and structured outputs.",
+        "Explored document analysis and conversational patterns for collecting inputs and driving recruiting tasks."
+      ]
+    },
+    {
+      "title": "Accurate Samples+",
+      "year": "2025",
+      "summary": "An automated medical sample management platform for delivery planning, hospital demand tracking, and inventory-aware workflows.",
+      "techStack": ["Python", "FastAPI", "Automation", "Email Alerts", "Backend Architecture"],
+      "image": "",
+      "liveUrl": "",
+      "repoUrl": "",
+      "highlights": [
+        "Built backend workflows for delivery allocation, doctor dispensation tracking, and inventory alerts for low or expiring stock.",
+        "Implemented tiered user flows and operational logic to reduce manual coordination and improve field efficiency."
+      ]
+    },
+    {
+      "title": "VPC+",
+      "year": "2021 - 2025",
+      "summary": "A multi-cloud disaster recovery platform supporting discovery, backup, restore, monitoring, and alerting across major cloud providers.",
+      "techStack": ["Python", "AWS", "Azure", "GCP", "IBM Cloud", "gRPC", "Celery", "Docker"],
+      "image": "",
+      "liveUrl": "",
+      "repoUrl": "",
+      "highlights": [
+        "Worked on cloud resource discovery and disaster recovery workflows spanning AWS, Azure, GCP, and IBM Cloud.",
+        "Contributed to backup, restore, monitoring, and alerting features for cloud-native workloads and VPC environments."
+      ]
+    }
+  ],
+  "githubRepositories": {
+    "navLabel": "GitHub",
+    "eyebrow": "Open source",
+    "heading": "GitHub",
+    "headingAccent": "repositories",
+    "profileUrl": "",
+    "profileLinkLabel": "View all repositories on GitHub",
+    "stats": [
+      {
+        "value": "6",
+        "label": "Selected repositories",
+        "tone": "blue"
+      },
+      {
+        "value": "",
+        "label": "Share your open-source wins here",
+        "icon": "★",
+        "tone": "orange"
+      }
+    ],
+    "repositories": [
+      {
+        "title": "Company Policy RAG Assistant",
+        "description": "Document-aware policy search and Q&A using retrieval, embeddings, and grounded answer generation.",
+        "language": "Python",
+        "languageColor": "#3572A5",
+        "stars": 0,
+        "url": ""
+      },
+      {
+        "title": "Customer Sentiment Analysis Agent",
+        "description": "An agentic workflow for classifying customer sentiment and surfacing recurring issues with business context.",
+        "language": "Python",
+        "languageColor": "#3572A5",
+        "stars": 0,
+        "url": ""
+      },
+      {
+        "title": "Hiring Agent",
+        "description": "A LangGraph-based prototype for structured recruiting assistance with conditional routing and tool usage.",
+        "language": "Python",
+        "languageColor": "#3572A5",
+        "stars": 0,
+        "url": ""
+      },
+      {
+        "title": "Accurate Samples+",
+        "description": "Backend workflows for medical sample management, delivery planning, and inventory-aware operations.",
+        "language": "Python",
+        "languageColor": "#3572A5",
+        "stars": 0,
+        "url": ""
+      },
+      {
+        "title": "VPC+",
+        "description": "Multi-cloud disaster recovery workflows for discovery, backup, restore, monitoring, and alerts.",
+        "language": "Python",
+        "languageColor": "#3572A5",
+        "stars": 0,
+        "url": ""
+      },
+      {
+        "title": "Portfolio",
+        "description": "A reusable, JSON-powered portfolio site designed for clear, maintainable engineering storytelling.",
+        "language": "JavaScript",
+        "languageColor": "#f1e05a",
+        "stars": 0,
+        "url": ""
+      }
+    ]
+  },
+  "testimonials": {
+    "navLabel": "Recommendations",
+    "eyebrow": "Social proof",
+    "heading": "What colleagues",
+    "headingAccent": "say",
+    "recommendations": [
+      {
+        "rating": 5,
+        "quote": "I had the privilege of working closely with Ashfaq as a backend developer on several challenging projects. Ashfaq is not only a talented and skilled developer but also a cloud computing expert with in-depth knowledge of IBM, GCP, and AWS platforms. What truly sets Ashfaq apart is his excellent communication skills and willingness to go the extra mile to help the team succeed. He has a friendly and approachable demeanor, making him a pleasure to collaborate with. Ashfaq's dedication to his work and his ability to tackle complex technical challenges make him an invaluable asset to any team. I highly recommend Ashfaq for his technical expertise, cloud knowledge, and his overall positive contribution to any project.",
+        "initials": "SH",
+        "name": "Shahzad Haider",
+        "role": "Sr Software Engineer · Folio3",
+        "url": "",
+        "linkLabel": "LinkedIn",
+        "accentColor": "#059669"
+      },
+      {
+        "rating": 4,
+        "quote": "Muhammad Ashfaq was an incredible developer during the time we worked together. He has creative solutions and is hardworking.",
+        "initials": "FS",
+        "name": "Fatina Shahzad",
+        "role": "Software Engineer · Emumba",
+        "url": "",
+        "linkLabel": "LinkedIn",
+        "accentColor": "#2563eb"
+      }
+    ],
+    "summary": {
+      "icon": "★",
+      "title": "LinkedIn recommendations",
+      "description": "Add your verified recommendation count and profile link here.",
+      "url": "",
+      "linkLabel": "LinkedIn",
+      "accentColor": "#d97706"
+    }
+  },
+  "education": [
+    {
+      "title": "BS Software Engineering",
+      "institution": "University of Engineering and Technology Peshawar",
+      "period": "2020",
+      "details": "CGPA 3.71. Ranked 3rd in Software Engineering."
+    }
+  ],
+  "availability": {
+    "eyebrow": "Currently available",
+    "heading": "Open for new projects & clients",
+    "intro": "Whether you are growing a product team or delivering an ambitious AI initiative, let us talk.",
+    "opportunities": [
+      {
+        "title": "Full-Time Employment",
+        "description": "On-site or remote Python backend and GenAI roles",
+        "icon": "briefcase"
+      },
+      {
+        "title": "Part-Time Engagement",
+        "description": "Flexible hours for advisory, backend, or AI delivery",
+        "icon": "clock"
+      },
+      {
+        "title": "Freelance Projects",
+        "description": "Focused GenAI and Python backend projects",
+        "icon": "project"
+      }
+    ],
+    "message": "Hiring for a Python backend or GenAI role, or looking for hands-on support on a focused project? I would be glad to connect.",
+    "ctaLabel": "Send me a message",
+    "ctaUrl": "#contact"
+  },
+  "contact": {
+    "availabilityLabel": "Open to work · Worldwide",
+    "heading": "Let’s build something",
+    "headingAccent": "great together",
+    "message": "Whether you need an AI workflow, a dependable backend, or cloud automation, I am available for full-time roles, focused engagements, and freelance projects worldwide.",
+    "email": "mashfaquet@gmail.com",
+    "location": "Islamabad, Pakistan",
+    "responseTime": "Typically responds within 24 hours",
+    "phone": "+92 310 0555713",
+    "channels": [
+      {
+        "label": "Email",
+        "value": "mashfaquet@gmail.com",
+        "url": "mailto:mashfaquet@gmail.com",
+        "icon": "@",
+        "accentColor": "#d97706"
+      },
+      {
+        "label": "LinkedIn",
+        "value": "linkedin.com/in/muhammad-ashfaq-a601341b6",
+        "url": "https://www.linkedin.com/in/muhammad-ashfaq-a601341b6",
+        "icon": "in",
+        "accentColor": "#66a4ff"
+      },
+      {
+        "label": "Phone / WhatsApp",
+        "value": "+92 310 0555713",
+        "url": "tel:+923100555713",
+        "icon": "↗",
+        "accentColor": "#32c48d"
+      }
+    ],
+    "opportunitiesHeading": "Quick opportunities",
+    "opportunitiesIntro": "Select an option to start a pre-addressed message",
+    "opportunities": [
+      {
+        "title": "Full-Time Role",
+        "status": "Open",
+        "icon": "▣",
+        "url": "mailto:mashfaquet@gmail.com?subject=Full-Time%20Role%20Opportunity"
+      },
+      {
+        "title": "Part-Time Engagement",
+        "status": "Open",
+        "icon": "◷",
+        "url": "mailto:mashfaquet@gmail.com?subject=Part-Time%20Engagement"
+      },
+      {
+        "title": "Freelance Project",
+        "status": "Open",
+        "icon": "◇",
+        "url": "mailto:mashfaquet@gmail.com?subject=Freelance%20Project%20Inquiry"
+      }
+    ]
+  }
+}
