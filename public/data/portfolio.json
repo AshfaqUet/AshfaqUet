@@ -77,7 +77,7 @@
     },
     {
       "category": "Models and Retrieval",
-      "items": ["OpenAI API", "Ollama", "Gemini", "Embeddings", "FAISS", "Chroma", "Vector Search", "Retrieval Pipelines"]
+      "items": ["OpenAI API", "Ollama", "Gemini", "Embeddings", "FAISS", "Chroma", "Vector Search", "Retrieval Pipelines", "Guardrails", "AI Gateway"]
     },
     {
       "category": "Backend Engineering",
@@ -137,15 +137,15 @@
   ],
   "projects": [
     {
-      "title": "Company Policy RAG Assistant",
+      "title": "Kubernetes RAG Assistant",
       "year": "2026",
-      "summary": "An internal GenAI assistant for policy search and document Q&A built on retrieval, embeddings, and grounded answer generation.",
-      "techStack": ["OpenAI API", "Ollama", "RAG", "FAISS", "Chroma", "Python"],
+      "summary": "An internal GenAI assistant for Kubernetes related search and document Q&A built on retrieval, embeddings, and grounded answer generation.",
+      "techStack": ["OpenAI API", "GenAI", "Groq", "RAG", "Qdrant vectordb", "Guardrails", "Portkey"],
       "image": "",
       "liveUrl": "",
-      "repoUrl": "",
+      "repoUrl": "https://github.com/AshfaqUet/production-rag",
       "highlights": [
-        "Built document chunking, vector search, and retrieval flows to answer questions against internal policy content.",
+        "Built document chunking, vector search, and retrieval flows to answer questions against kubernetes content. Added guardrails to optimize the token consumption and to secure the system. Also Added Portkey for fallback and caching",
         "Explored multiple retrieval approaches to improve answer relevance and reduce manual policy lookup effort."
       ]
     },
