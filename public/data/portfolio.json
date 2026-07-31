@@ -224,12 +224,12 @@
     ],
     "repositories": [
       {
-        "title": "Company Policy RAG Assistant",
-        "description": "Document-aware policy search and Q&A using retrieval, embeddings, and grounded answer generation.",
+        "title": "Kubernetes RAG Assistant",
+        "description": "Document-aware kubernetes search and Q&A using retrieval, embeddings, and grounded answer generation.",
         "language": "Python",
         "languageColor": "#3572A5",
         "stars": 0,
-        "url": ""
+        "url": "https://github.com/AshfaqUet/production-rag/tree/main"
       },
       {
         "title": "Customer Sentiment Analysis Agent",
